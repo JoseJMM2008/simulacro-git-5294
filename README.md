@@ -8,3 +8,4 @@
 | :--- | :--- |
 | `estilos.css` | Define los estilos visuales y el diseño de las páginas web. |
 | `.gitignore` | Indica a Git qué archivos o carpetas debe ignorar (como `claves.txt`) para no subirlos al repositorio. | 
+[Mi repositorio](https://github.com/JoseJMM2008/simulacro-git-5294)
